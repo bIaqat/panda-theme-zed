@@ -1,6 +1,6 @@
 id = "panda-theme"
 name = "Panda Theme"
-version = "0.9.1"
+version = "0.9.2"
 schema_version = 1
 authors = ["blaqat <blaqat.ag@gmail.com>"]
 description = "Panda Syntax theme for Zed"
